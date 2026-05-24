@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<!--iconos-->
+	<script src="https://kit.fontawesome.com/2600c6ce36.js"
+crossorigin="anonymous"> </script>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title>Proyecto Web</title>
+
+	<!--Enlace de CSS-->
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+	<!-- Slider -->
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+	<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuIcon = document.getElementById("menu-icon");
+    const menu = document.querySelector("nav ul");
+
+    menuIcon.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        if (menu.style.display === "block") {
+            menu.style.display = "none";
+        } else {
+            menu.style.display = "block";
+        }
+    });
+
+});
+</script>
+</head>
+<body>	
+	<div id="wrapper">
+
+		<div id="banner-wrapper">
+			<header>
+				<div class="header-inner">
+					<a href="index.html" id="logo">
+						<img src="IMG/logo.png" alt="" srcset="">
+					</a>
+
+					<nav>
+						<a href="#" id="menu-icon">
+							<i class="fa fa-bars"></i>
+						</a>
+
+						<ul>
+							<li>
+								<a href="index.html" class="current">Inicio</a>
+							</li>
+							
+							<li>
+								<a href="#skills">Habilidades</a>
+							</li>
+
+							<li>
+								<a href="#portfolio">Sobre mi</a>
+							</li>
+							<li>
+								<a href="#services">Fortalezas</a>
+							</li>
+							<li>
+								<a href="#contact">Contacto </a>
+							</li>
+
+							<li>
+								<a href="login/login.html"> Iniciar Sesión </a>
+							</li>
+							
+						</ul>
+					</nav>
+
+				</div>
+
+			</header>
+
+			<section class="slider-wrap">
+				<ul class="imagen1">
+					<li><img src="Slider/imagen1.jpg" > </li>
+					<li><img src="Slider/imagen2.jpg"> </li>
+					<li><img src="Slider/imagen3.jpg"> </li>
+				</ul>
+
+			</section>
+
+		</div>
+	</div>
+ 
+	<section class="Uno-tercero" id="skills">
+		<div class="icon-wrap">
+		<i class="fa fa-heart"></i>	
+		</div>
+		<h3>Valores</h3>
+		<p>
+			Mis valores se basan en la responsabilidad, la honestidad y el respeto, ya que considero importante cumplir con mis compromisos, actuar con sinceridad y mantener una buena relación con las demás personas. También practico la disciplina y la perseverancia para esforzarme cada día y alcanzar mis metas personales y profesionales. Además, valoro la creatividad, la innovación y el trabajo en equipo, porque me permiten aprender nuevas ideas, resolver problemas y colaborar de manera positiva con otras personas para lograr mejores resultados.
+		</p>
+
+	</section>
+
+	<section class="Uno-tercero" id="skills">
+		<div class="icon-wrap">
+		<i class="fa fa-flag"></i>	
+		</div>
+		<h3>Mision</h3>
+		<p>
+			Mi misión es prepararme académica y profesionalmente en el área de sistemas, programación y tecnología, esforzándome cada día por mejorar mis capacidades y conocimientos. Busco realizar trabajos de calidad con responsabilidad, creatividad y dedicación, brindando soluciones tecnológicas eficientes y útiles. También deseo trabajar con honestidad y respeto, ayudando a otras personas a través de mis conocimientos y contribuyendo al desarrollo tecnológico de mi comunidad y del país.
+		</p>
+
+	</section>
+
+	<section class="Uno-tercero" id="skills">
+		<div class="icon-wrap">
+		<i class="fa fa-rocket"></i>	
+		</div>
+		<h3>Vision</h3>
+		<p>
+			Ser un profesional destacado en el área de tecnología y sistemas informáticos, reconocido por mis conocimientos, habilidades y valores. Aspiro a desarrollar proyectos innovadores que ayuden a mejorar la vida de las personas y el funcionamiento de las empresas mediante el uso de la tecnología. Deseo crecer personal y profesionalmente, adquiriendo nuevas experiencias y aprendiendo constantemente para convertirme en una persona capaz de enfrentar cualquier reto en el mundo digital y laboral.
+		</p>
+
+	</section>
+	<div class="clearfix-padding"></div>
+
+	<!--Portafolio-->
+<section class="left-col" id="portfolio">
+
+	<h3>Sobre Mi</h3>
+	<p>Soy una persona responsable, creativa y comprometida con mis metas. Me gusta aprender cosas nuevas, trabajar en equipo y esforzarme para mejorar cada día tanto en lo personal como en lo académico.
+Me considero alguien dedicado, con deseos de superación y con una actitud positiva ante los retos. Entre mis cualidades destacan la disciplina, el respeto y la perseverancia, valores que aplico en las actividades que realizo diariamente.
+Uno de mis principales objetivos es continuar creciendo profesionalmente y adquirir nuevos conocimientos que me ayuden a alcanzar mis metas en el futuro.</p>
+</section>
+
+<section class="sidebar">
+	<img src="IMG/imagen1.png" alt="" class="mundo">
+</section>
+
+<div class="clearfix-padding"></div>
+
+
+
+
+
+
+
+	<!-- SERVICIOS-->
+	<div class="one-third-padding" id="services"> 
+		<h3>Metas </h3>
+		<img src="IMG/imagen4.png" alt="">
+		<p>En el corto plazo, quiero terminar mis estudios con excelencia y desarrollar habilidades que me hagan destacar. En los próximos 5 años me veo trabajando en algo que me apasione, siendo económicamente independiente y construyendo algo propio. A largo plazo, quiero ser alguien que inspire a otros y dejar una huella positiva en mi comunidad.</p>
+	</div>
+		<div class="one-third-padding" id="services"> 
+		<h3> Fortalezas  </h3>
+		<img src="IMG/imagen5.png" alt="">
+		<p>Soy una persona creativa, comprometida y con mucha capacidad para aprender. Me adapto bien a los cambios y siempre busco dar lo mejor de mí. Sin embargo, reconozco que a veces soy demasiado exigente conmigo mismo y que necesito trabajar en mi constancia cuando las cosas se ponen difíciles. Eso también es parte de mi crecimiento.</p>
+	 </div>
+		<div class="one-third-padding" id="services"> 
+		<h3> Propósito de Vida </h3>
+		<img src="IMG/imagen6.png" alt="">
+		<p>Estoy aquí para crecer, para aprender y para ser una versión mejor de mí cada día. Mi propósito es vivir con intención, rodearme de personas que me sumen y contribuir a algo más grande que yo mismo. Quiero que las personas que me conocen sientan que su vida fue mejor por haberme tenido cerca.</p>
+	</div>
+
+	
+	<footer>
+		<div class="banner-wrapper">
+			<div class="icon-text">
+				<div class="icon-text-icon">
+					<ul class="footer-nav">
+						<li>
+							<a href="#Index.html">Inicio</a>
+						</li>
+						<li>
+							<a href="#skills">Habilidades</a>
+						</li>
+						<li>
+							<a href="#portfolio">Sobre mi</a>
+						</li>
+						<li>
+							<a href="#contact">Contacto</a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="icon-text-text" id="contact">
+					<ul class="social">
+						<li>
+							<a href="mailto:creyesc23@miumg.edu.gt" target="_blank">
+								<i class="fa fa-envelope-o"></i>
+							</a>
+						</li>
+
+						<li>
+							<a href="https://facebook.com/CarlosReyes" target="_blank">
+							<i class="fa fa-facebook"></i>
+							</a>
+						</li>
+					
+						<li>
+							<a href="https://instagram.com/c4rlos_r21" target="_blank">
+							<i class="fa fa-instagram"></i>
+							</a>
+						</li>
+					</ul>
+
+				</div>
+
+			</div>
+		</div>
+	</footer>
+
+	<footer class="footer-second">
+<p> &copy; Carlos Gustavo Reyes Castro</p>
+<p> Carne: 5390-26-24584</p>
+<p>Seccion:D</p>
+	</footer>
+
+	
+	<script>
+
+		$(document).ready(function(){
+			$('.imagen1').bxSlider({
+				mode: 'fade'
+			})
+			$('.imagen2').bxSlider({
+				mode: 'fade'
+			})
+			$('.imagen3').bxSlider({
+				mode: 'fade'
+			})
+		})
+
+	</script>
+</body>
+</html>
